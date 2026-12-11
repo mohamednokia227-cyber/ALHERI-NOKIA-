@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALHERI NOKIA — Formations réseau & Hotspot</title>
+<style>
+:root{--navy:#071b35;--blue:#0d4d91;--cyan:#22c5d8;--light:#f3f7fc;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--light);color:#172338}
+header{background:var(--navy);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+select{padding:9px;border-radius:8px;border:0}
+.hero{padding:75px 7%;background:linear-gradient(120deg,#071b35,#0d4d91);color:white}
+.hero h1{font-size:clamp(30px,6vw,52px);max-width:750px;margin:0 0 18px}
+.hero p{font-size:18px;line-height:1.7;max-width:650px;color:#e1edf8}
+.btn{display:inline-block;background:var(--cyan);color:#06223d;padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:bold;margin:8px 8px 0 0}
+.btn.alt{background:white;color:var(--blue)}
+section{padding:55px 7%}
+h2{text-align:center;color:var(--navy);font-size:30px;margin:0 0 12px}
+.subtitle{text-align:center;color:#617187;margin:0 auto 30px;max-width:650px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:white;padding:24px;border-radius:15px;box-shadow:0 5px 20px #071b3510}
+.card h3{color:var(--blue);margin-top:0}
+.price{font-size:25px;color:#07899a;font-weight:bold;margin:15px 0}
+.card p{line-height:1.6;color:#58677b}
+.features{background:#e7f2fb}
+.features ul{max-width:750px;margin:auto;line-height:2.2}
+.contact{text-align:center;background:var(--navy);color:white}
+.contact h2{color:white}
+.contact p{line-height:1.8}
+footer{text-align:center;background:#041326;color:#cbd8e8;padding:22px;font-size:13px}
+@media(max-width:600px){header{padding:16px 5%}nav{gap:12px}.hero{padding:55px 6%}section{padding:42px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ALHERI <span>NOKIA</span></div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#formations">Formations</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <select id="langue" aria-label="Choisir la langue">
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+    <option value="ha">Hausa</option>
+    <option value="ar">العربية</option>
+    <option value="es">Español</option>
+    <option value="pt">Português</option>
+  </select>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <h1 id="titre">Apprenez les réseaux. Maîtrisez le Wi-Fi. Développez votre activité.</h1>
+  <p id="intro">ALHERI NOKIA vous accompagne dans l'apprentissage de MikroTik, du Wi-Fi, des systèmes Hotspot et de la gestion des tickets de connexion.</p>
+  <a class="btn" href="#formations" id="btnFormation">Découvrir les formations</a>
+  <a class="btn alt" href="https://wa.me/22787551817" id="btnContact">Nous contacter</a>
+</section>
+
+<section id="formations">
+  <h2 id="titreFormations">Nos formations</h2>
+  <p class="subtitle" id="sousTitre">Des cours pratiques pour apprendre et progresser à votre rythme.</p>
+  <div class="cards">
+    <article class="card">
+      <h3 id="cours1">MikroTik — Débutant</h3>
+      <p id="desc1">Découvrez les bases du routeur MikroTik, les adresses IP, DHCP, le partage de connexion et les premières configurations.</p>
+      <div class="price">5 000 FCFA</div>
+      <a class="btn inscription" href="https://wa.me/22787551817?text=Je%20souhaite%20m'inscrire%20à%20la%20formation%20MikroTik">S'inscrire</a>
+    </article>
+    <article class="card">
+      <h3 id="cours2">Hotspot & Mikhmon</h3>
+      <p id="desc2">Apprenez à créer un Hotspot, gérer les utilisateurs, configurer les profils et générer des tickets Wi-Fi.</p>
+      <div class="price">10 000 FCFA</div>
+      <a class="btn inscription" href="https://wa.me/22787551817?text=Je%20souhaite%20m'inscrire%20à%20la%20formation%20Hotspot">S'inscrire</a>
+    </article>
+    <article class="card">
+      <h3 id="cours3">Réseaux avancés</h3>
+      <p id="desc3">Approfondissez les réseaux, les points d'accès, les liaisons sans fil et les installations professionnelles.</p>
+      <div class="price">15 000 FCFA</div>
+      <a class="btn inscription" href="https://wa.me/22787551817?text=Je%20souhaite%20m'inscrire%20à%20la%20formation%20Réseaux">S'inscrire</a>
+    </article>
+  </div>
+</section>
+
+<section class="features" id="apropos">
+  <h2 id="titreApropos">Pourquoi choisir ALHERI NOKIA ?</h2>
+  <p class="subtitle" id="texteApropos">Notre objectif est de rendre les compétences réseau accessibles à tous.</p>
+  <ul>
+    <li id="avantage1">Des formations orientées vers la pratique.</li>
+    <li id="avantage2">Un apprentissage adapté aux débutants et aux techniciens.</li>
+    <li id="avantage3">Des connaissances utiles pour développer votre activité.</li>
+    <li id="avantage4">Un accompagnement et une assistance par WhatsApp.</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2 id="titreContact">Contactez-nous</h2>
+  <p>ALHERI NOKIA — Formations réseau & Hotspot</p>
+  <p>WhatsApp : +227 87 55 18 17<br>WhatsApp : +227 96 99 62 90</p>
+  <a class="btn" href="https://wa.me/22787551817">Écrire sur WhatsApp</a>
+  <a class="btn alt" href="https://wa.me/22796996290">Contacter le deuxième numéro</a>
+</section>
+</main>
+
+<footer>
+  © <span id="annee"></span> ALHERI NOKIA — Tous droits réservés.
+</footer>
+
+<script>
+document.getElementById("annee").textContent=new Date().getFullYear();
+
+const textes={
+fr:{
+titre:"Apprenez les réseaux. Maîtrisez le Wi-Fi. Développez votre activité.",
+intro:"ALHERI NOKIA vous accompagne dans l'apprentissage de MikroTik, du Wi-Fi, des systèmes Hotspot et de la gestion des tickets de connexion.",
+btnFormation:"Découvrir les formations",btnContact:"Nous contacter",
+titreFormations:"Nos formations",sousTitre:"Des cours pratiques pour apprendre et progresser à votre rythme.",
+cours1:"MikroTik — Débutant",desc1:"Découvrez les bases du routeur MikroTik, les adresses IP, DHCP, le partage de connexion et les premières configurations.",
+cours2:"Hotspot & Mikhmon",desc2:"Apprenez à créer un Hotspot, gérer les utilisateurs, configurer les profils et générer des tickets Wi-Fi.",
+cours3:"Réseaux avancés",desc3:"Approfondissez les réseaux, les points d'accès, les liaisons sans fil et les installations professionnelles.",
+titreApropos:"Pourquoi choisir ALHERI NOKIA ?",texteApropos:"Notre objectif est de rendre les compétences réseau accessibles à tous.",
+avantage1:"Des formations orientées vers la pratique.",avantage2:"Un apprentissage adapté aux débutants et aux techniciens.",avantage3:"Des connaissances utiles pour développer votre activité.",avantage4:"Un accompagnement et une assistance par WhatsApp.",titreContact:"Contactez-nous"
+},
+en:{
+titre:"Learn networking. Master Wi-Fi. Grow your business.",
+intro:"ALHERI NOKIA helps you learn MikroTik, Wi-Fi, Hotspot systems and Wi-Fi ticket management.",
+btnFormation:"Explore courses",btnContact:"Contact us",titreFormations:"Our courses",sousTitre:"Practical courses to learn and progress at your own pace.",
+cours1:"MikroTik — Beginner",desc1:"Learn router basics, IP addresses, DHCP, internet sharing and basic configuration.",
+cours2:"Hotspot & Mikhmon",desc2:"Learn to create a Hotspot, manage users, configure profiles and generate Wi-Fi tickets.",
+cours3:"Advanced networking",desc3:"Learn more about networks, access points, wireless links and professional installations.",
+titreApropos:"Why choose ALHERI NOKIA?",texteApropos:"Our goal is to make networking skills accessible to everyone.",
+avantage1:"Practical training.",avantage2:"Learning for beginners and technicians.",avantage3:"Useful skills to grow your business.",avantage4:"WhatsApp support and assistance.",titreContact:"Contact us"
+},
+ha:{
+titre:"Koyi harkokin network. Ka iya Wi-Fi. Ka bunkasa kasuwancinka.",
+intro:"ALHERI NOKIA na taimaka maka koyon MikroTik, Wi-Fi, Hotspot da sarrafa tikitin Wi-Fi.",
+btnFormation:"Duba darussanmu",btnContact:"Tuntube mu",titreFormations:"Darussanmu",sousTitre:"Darussa na aiki domin ka koyi sana'a a hankali.",
+cours1:"MikroTik — Matakin farko",desc1:"Koyi tushen MikroTik, IP address, DHCP da raba intanet.",
+cours2:"Hotspot da Mikhmon",desc2:"Koyi kafa Hotspot, sarrafa masu amfani da kirkirar tikitin Wi-Fi.",
+cours3:"Advanced Networking",desc3:"Koyi karin bayani kan network, access point da wireless link.",
+titreApropos:"Me ya sa za ka zabi ALHERI NOKIA?",texteApropos:"Manufarmu ita ce kowa ya iya koyon harkokin network.",
+avantage1:"Darussa masu amfani a aikace.",avantage2:"Darussa ga masu farawa da technicians.",avantage3:"Ilimi domin bunkasa kasuwancinka.",avantage4:"Taimako ta WhatsApp.",titreContact:"Tuntube mu"
+},
+ar:{
+titre:"تعلم الشبكات. أتقن الواي فاي. طور عملك.",
+intro:"تساعدك ALHERI NOKIA على تعلم MikroTik والواي فاي وأنظمة Hotspot وإدارة تذاكر الاتصال.",
+btnFormation:"اكتشف الدورات",btnContact:"اتصل بنا",titreFormations:"دوراتنا",sousTitre:"دروس عملية للتعلم والتقدم حسب سرعتك.",
+cours1:"MikroTik — للمبتدئين",desc1:"تعلم أساسيات MikroTik وعناوين IP وDHCP ومشاركة الإنترنت.",
+cours2:"Hotspot و Mikhmon",desc2:"تعلم إنشاء Hotspot وإدارة المستخدمين وإنشاء تذاكر Wi-Fi.",
+cours3:"الشبكات المتقدمة",desc3:"تعلم الشبكات ونقاط الوصول والاتصالات اللاسلكية.",
+titreApropos:"لماذا تختار ALHERI NOKIA؟",texteApropos:"هدفنا جعل مهارات الشبكات متاحة للجميع.",
+avantage1:"تدريب عملي.",avantage2:"تعلم للمبتدئين والفنيين.",avantage3:"مهارات مفيدة لتطوير عملك.",avantage4:"المساعدة عبر واتساب.",titreContact:"اتصل بنا"
+},
+es:{
+titre:"Aprende redes. Domina el Wi-Fi. Desarrolla tu negocio.",
+intro:"ALHERI NOKIA te ayuda a aprender MikroTik, Wi-Fi, sistemas Hotspot y gestión de tickets.",
+btnFormation:"Ver cursos",btnContact:"Contáctanos",titreFormations:"Nuestros cursos",sousTitre:"Cursos prácticos para aprender a tu propio ritmo.",
+cours1:"MikroTik — Principiante",desc1:"Aprende los fundamentos de MikroTik, IP, DHCP y compartir internet.",
+cours2:"Hotspot y Mikhmon",desc2:"Aprende a crear Hotspot, administrar usuarios y generar tickets Wi-Fi.",
+cours3:"Redes avanzadas",desc3:"Aprende sobre redes, puntos de acceso y enlaces inalámbricos.",
+titreApropos:"¿Por qué elegir ALHERI NOKIA?",texteApropos:"Nuestro objetivo es hacer que las redes sean accesibles para todos.",
+avantage1:"Formación práctica.",avantage2:"Aprendizaje para principiantes y técnicos.",avantage3:"Habilidades para desarrollar tu negocio.",avantage4:"Asistencia por WhatsApp.",titreContact:"Contáctanos"
+},
+pt:{
+titre:"Aprenda redes. Domine o Wi-Fi. Desenvolva seu negócio.",
+intro:"A ALHERI NOKIA ajuda você a aprender MikroTik, Wi-Fi, sistemas Hotspot e gestão de tickets.",
+btnFormation:"Ver cursos",btnContact:"Fale conosco",titreFormations:"Nossos cursos",sousTitre:"Cursos práticos para aprender no seu ritmo.",
+cours1:"MikroTik — Iniciante",desc1:"Aprenda o básico do MikroTik, IP, DHCP e compartilhamento de internet.",
+cours2:"Hotspot e Mikhmon",desc2:"Aprenda a criar Hotspot, gerenciar usuários e gerar tickets Wi-Fi.",
+cours3:"Redes avançadas",desc3:"Aprenda sobre redes, pontos de acesso e conexões sem fio.",
+titreApropos:"Por que escolher ALHERI NOKIA?",textoApropos:"Nosso objetivo é tornar as redes acessíveis a todos.",
+avantage1:"Formação prática.",avantage2:"Aprendizagem para iniciantes e técnicos.",avantage3:"Conhecimentos para desenvolver seu negócio.",avantage4:"Suporte pelo WhatsApp.",titreContact:"Fale conosco"
+}
+};
+
+document.getElementById("langue").addEventListener("change",function(){
+const t=textes[this.value]||textes.fr;
+for(const id in t){
+const el=document.getElementById(id);
+if(el)el.textContent=t[id];
+}
+document.documentElement.lang=this.value;
+document.documentElement.dir=this.value==="ar"?"rtl":"ltr";
+});
+</script>
+</body>
+</html>
